@@ -662,6 +662,410 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:RotaryEncoder_Switch"
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RotaryEncoder_Switch"
+				(at 0 -6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -3.81 4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "rotary switch encoder switch push button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "RotaryEncoder*Switch*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RotaryEncoder_Switch_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54) (xy -3.81 2.54) (xy -3.81 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 0) (xy -3.81 0) (xy -3.81 -1.016) (xy -3.302 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy -3.81 -2.54) (xy -3.81 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.318 0) (xy -3.81 0) (xy -3.81 1.016) (xy -3.302 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.81 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.778) (xy -0.635 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -0.381 0)
+					(radius 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.381 -1.778) (xy -0.381 1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.381 -2.794)
+					(mid -3.0988 -0.0635)
+					(end -0.381 2.667)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 1.778) (xy -0.127 -1.778)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 2.921) (xy -0.508 2.667) (xy 0.127 2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 -3.048) (xy -0.508 -2.794) (xy 0.127 -2.413)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 1.016) (xy 3.81 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 0) (xy 3.429 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 4.318 1.016)
+					(radius 0.127)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 4.318 -1.016)
+					(radius 0.127)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 4.318 2.54) (xy 4.318 1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 4.318 -2.54) (xy 4.318 -1.016)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RotaryEncoder_Switch_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Mechanical:MountingHole"
 			(pin_names
 				(offset 1.016)
@@ -1955,6 +2359,26 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 63.5) (xy 12.7 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04cedc1a-a9dc-4ca0-9415-300069d15eda")
+	)
+	(wire
+		(pts
+			(xy 34.29 60.96) (xy 34.29 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04e1d05f-c08d-4633-8b64-49ebbf923761")
+	)
+	(wire
+		(pts
 			(xy 198.12 109.22) (xy 214.63 109.22)
 		)
 		(stroke
@@ -2035,6 +2459,16 @@
 	)
 	(wire
 		(pts
+			(xy 12.7 63.5) (xy 12.7 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17d73936-cc6c-40d2-b0c9-16003ecfcb8c")
+	)
+	(wire
+		(pts
 			(xy 78.74 60.96) (xy 86.36 60.96)
 		)
 		(stroke
@@ -2052,6 +2486,16 @@
 			(type default)
 		)
 		(uuid "1beff4f1-2669-4aa8-ab7b-8f4a1d1fa51b")
+	)
+	(wire
+		(pts
+			(xy 31.75 55.88) (xy 31.75 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c142c0d-c7cd-4a15-81f0-07d99b2e7216")
 	)
 	(wire
 		(pts
@@ -2075,6 +2519,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 86.36) (xy 36.83 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e44f00c-6031-47d0-a3fa-70a353025976")
+	)
+	(wire
+		(pts
 			(xy 198.12 90.17) (xy 214.63 90.17)
 		)
 		(stroke
@@ -2092,6 +2546,16 @@
 			(type default)
 		)
 		(uuid "1fb5c452-d13b-447d-bf0b-e6ee7f05b850")
+	)
+	(wire
+		(pts
+			(xy 16.51 83.82) (xy 19.05 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2012f3d4-3427-4698-8b7d-2be20ecca25b")
 	)
 	(wire
 		(pts
@@ -2172,6 +2636,16 @@
 			(type default)
 		)
 		(uuid "3dbc9252-2db1-4734-956a-60e4438b6219")
+	)
+	(wire
+		(pts
+			(xy 33.02 66.04) (xy 19.05 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ffc4b45-5699-4d40-9d65-9a57012b4081")
 	)
 	(wire
 		(pts
@@ -2265,6 +2739,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 60.96) (xy 34.29 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5549d958-51dc-47a3-984e-267ec718e58d")
+	)
+	(wire
+		(pts
 			(xy 148.59 90.17) (xy 165.1 90.17)
 		)
 		(stroke
@@ -2272,6 +2756,16 @@
 			(type default)
 		)
 		(uuid "62d013f4-94ee-4b13-8663-ae7cd6d0a0c3")
+	)
+	(wire
+		(pts
+			(xy 33.02 58.42) (xy 33.02 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66a812b2-08c1-4760-a7ee-b32378643c9d")
 	)
 	(wire
 		(pts
@@ -2392,6 +2886,16 @@
 			(type default)
 		)
 		(uuid "8ed99a8e-6150-4121-a0fb-a779275a5789")
+	)
+	(wire
+		(pts
+			(xy 12.7 86.36) (xy 19.05 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91ff0849-0a25-405c-b2f8-f5c381afe4b6")
 	)
 	(wire
 		(pts
@@ -2545,6 +3049,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 55.88) (xy 31.75 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6aef1a3-8048-437d-ab70-e98afd084345")
+	)
+	(wire
+		(pts
 			(xy 115.57 109.22) (xy 132.08 109.22)
 		)
 		(stroke
@@ -2565,6 +3079,16 @@
 	)
 	(wire
 		(pts
+			(xy 19.05 66.04) (xy 19.05 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9a46c18-3e39-4f5e-a0ca-21f33fea0a02")
+	)
+	(wire
+		(pts
 			(xy 165.1 109.22) (xy 181.61 109.22)
 		)
 		(stroke
@@ -2582,6 +3106,16 @@
 			(type default)
 		)
 		(uuid "ee6de8be-9a2f-42f7-8083-c0cf660bc46b")
+	)
+	(wire
+		(pts
+			(xy 40.64 58.42) (xy 33.02 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f24e03de-472c-4ece-9bfe-5ad388451ec9")
 	)
 	(wire
 		(pts
@@ -2734,6 +3268,16 @@
 		(uuid "72cb3558-0387-48a3-8826-61510f905bcb")
 	)
 	(label "GND"
+		(at 16.51 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ae840ef-5dd2-4801-8c2b-539b901a1195")
+	)
+	(label "GND"
 		(at 36.83 48.26 180)
 		(effects
 			(font
@@ -2743,7 +3287,7 @@
 		)
 		(uuid "8b255a34-7e37-4860-ab1c-c051338f3427")
 	)
-	(label "CS"
+	(label "MOSI"
 		(at 40.64 50.8 180)
 		(effects
 			(font
@@ -2762,6 +3306,16 @@
 			(justify left bottom)
 		)
 		(uuid "915ef154-6d36-4e1a-a357-ab48d822c584")
+	)
+	(label "GND"
+		(at 36.83 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "930f94ee-70dd-4b22-9ef9-e0fbf7254ca6")
 	)
 	(label "Column_6"
 		(at 209.55 63.5 90)
@@ -2803,7 +3357,7 @@
 		)
 		(uuid "a0be43ae-368f-4107-adb7-60d825460fb9")
 	)
-	(label "CS"
+	(label "MOSI"
 		(at 26.67 60.96 0)
 		(effects
 			(font
@@ -2812,6 +3366,16 @@
 			(justify left bottom)
 		)
 		(uuid "a14e3b4d-5005-43fc-bd70-888a3c5fd15d")
+	)
+	(label "CS"
+		(at 26.67 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cf8b54ea-3632-4d06-84d6-2b8818291e56")
 	)
 	(label "GND"
 		(at 36.83 45.72 180)
@@ -2912,6 +3476,95 @@
 			(justify left bottom)
 		)
 		(uuid "f8f4caee-621a-46ab-aae3-96389df69439")
+	)
+	(symbol
+		(lib_id "Device:RotaryEncoder_Switch")
+		(at 26.67 83.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a5181af-8eab-482f-8c4f-46006b242551")
+		(property "Reference" "SW4"
+			(at 26.67 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RotaryEncoder_Switch"
+			(at 26.67 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+			(at 22.86 79.756 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 26.67 77.216 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
+			(at 26.67 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B"
+			(uuid "744e2545-a555-4cca-ae69-60536513af84")
+		)
+		(pin "A"
+			(uuid "24b2f7ea-1941-419f-892b-0994ae2d0175")
+		)
+		(pin "S2"
+			(uuid "7bfb47d5-9ef7-4158-8981-5ba13cd5fce7")
+		)
+		(pin "C"
+			(uuid "1bc2173b-17ba-42df-8642-0434c20552bf")
+		)
+		(pin "S1"
+			(uuid "805a601f-080c-4734-949e-dbb4f8973164")
+		)
+		(instances
+			(project "my_keeb_v2_kicad"
+				(path "/908086ea-f4bb-4c16-84c5-a30cb50b08de/b9c84f99-fcf0-4dec-8565-8a76d6970543"
+					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:D")
@@ -6872,6 +7525,82 @@
 			(project "my_keeb_v2_kicad"
 				(path "/908086ea-f4bb-4c16-84c5-a30cb50b08de/b9c84f99-fcf0-4dec-8565-8a76d6970543"
 					(reference "CH21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 73.66 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e20ec600-0a1f-4a7a-8936-731a1f102077")
+		(property "Reference" "H11"
+			(at 76.2 104.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 76.2 106.6799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 73.66 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 73.66 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "my_keeb_v2_kicad"
+				(path "/908086ea-f4bb-4c16-84c5-a30cb50b08de/b9c84f99-fcf0-4dec-8565-8a76d6970543"
+					(reference "H11")
 					(unit 1)
 				)
 			)

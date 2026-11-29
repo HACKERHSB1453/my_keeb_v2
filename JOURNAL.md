@@ -22,7 +22,7 @@ Here are some photos of the process: ![alt text](image-2.png) ![alt text](image-
 
 # October 30: I made some general progress. 
 
-I changed some thing in the PCB, added a receiver for the wireless connection. And I started the case design in freecad. But I have never used freecad before, and it was really had for me to get used to it. I have spent around 2 hours trying to figure out how to use freecad, and I still couldnt. I thought about switching to fusion but I ended up continuing with freecad. Since I wanted to end up learning it since there is no fusion in linux. 
+I changed some things on the PCB, added a receiver for the wireless connection. And I started the case design in freecad. But I have never used freecad before, and it was really had for me to get used to it. I have spent around 2 hours trying to figure out how to use freecad, and I still couldnt. I thought about switching to fusion but I ended up continuing with freecad. Since I wanted to end up learning it since there is no fusion in linux. 
 Here are some photos of the process: ![alt text](image-4.png) ![alt text](image-5.png) ![alt text](image-6.png)
 **Total time spent: 1 hour and 45 minutes**
 
@@ -36,5 +36,56 @@ Here are some photos of the process: ![alt text](image-7.png) ![alt text](image-
 
 It is near begin complete. But there where some important design changes. I made the keyboard compatible with both V1 and V2 choc switches using a custom footprint. I had to reroute some wires in the pcb to make it compatible with both switches. I also decided to add a nice!view screen. I have investigated a bit and they fit really well what I need. They are fast and they dont are similar to e-ink displays. I have added the display to the schematics and the PCB. The PCB is fully routed, I added some more mountholes for having something to cover the screen and microcontroller.
 
-Here are some photos of the process: ![alt text](image-11.png) ![alt text](image-12.png) ![alt text](image-13.png) ![alt text](image-14.png)
+Here are some photos of the process: 
+![alt text](image-11.png) 
+![alt text](image-12.png) 
+![alt text](image-13.png) 
+![alt text](image-14.png)
 **Total time spent: 4 hours**
+
+# November 7: I have made some changes on the design
+
+I have decided to add knobs to the design since they are usefull and they are cool. I have changed the battery possitions to be able to fit it and, and also updated the model in freecad. 
+
+Here are some photos: 
+![alt text](image-15.png) 
+![alt text](image-16.png)
+**Total time spent: 2 hours**
+# November 8: I had to change a lot of things
+
+While I was designing the case I noticed that my layout was wrong. And that I had not followed my original layout in the PCB, so I had to change that, I basically moved eveything and rerouted all the things that had conflicts. Now the PCB matches the actual layout. I have also decided to move the battery connector to the backside of the PCB, because I noticed that I wouldnt be able to connect the battery connector in the previous spot because of the rotory encoder. After that I updated my design in freecad with the new PCB
+
+Here are some photos of the process: 
+![alt text](image-17.png)
+**Total time spent: 2 hours**
+
+# November 9: I have made some progress
+
+I added 3D models to the kicad PCB, so I could see how the final keyboar will look like. And I kept designing the case. 
+
+Here are some photos of the process:
+![alt text](image-18.png)
+**Total time spent: 1.5 hours**
+# November 11: I have made a lot of progress
+
+I have made a lot of progress, I have added a plate for both halves. added rounded corners to it. I have also added a cover for the microcontoller and the knob. The case if finally complete.
+
+Here are some photos:
+![alt text](image-19.png) 
+![alt text](image-20.png)
+**Total time spent: 5 hours**
+# November 20: I have started and finished the case of the dongle.
+
+I spend the day designing the case of the dongle. And finished it. 
+
+Here are some photos: 
+![alt text](image-21.png) 
+![alt text](image-22.png) 
+![alt text](image-23.png)
+**Total time spent: 3.5 hours**
+
+# November 21,22,23 I have decided to change some stuff
+
+I decided to change some stuff in the design of the case because it didnt felt quite right. And I have spend the following days changing it. I forgot to make screenshots in the process, but here is the final result ![alt text](image-24.png) 
+I have also decided to get a shorter rotory encoder.
+**Total time spent: 6.5 hours**
