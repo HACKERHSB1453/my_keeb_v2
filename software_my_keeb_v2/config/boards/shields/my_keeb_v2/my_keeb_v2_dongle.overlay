@@ -1,0 +1,30 @@
+#include "my_keeb_v2.dtsi"
+
+/ {
+    chosen {
+        zmk,kscan = &kscan_mock;
+    };
+
+    kscan_mock: kscan_mock {
+        compatible = "zmk,kscan-mock";
+        columns = <0>;
+        rows = <0>;
+        events = <0>;
+    };
+};
+
+&default_layout {
+    kscan = <&kscan_mock>;
+};
+
+&kscan0 {
+    status = "disabled";
+};
+
+&kscan_matrix {
+    status = "disabled";
+};
+
+&kscan_direct {
+    status = "disabled";
+};

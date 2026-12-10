@@ -1,0 +1,4 @@
+#include "my_keeb_v2.dtsi"
+&left_encoder {
+    status = "okay";
+};

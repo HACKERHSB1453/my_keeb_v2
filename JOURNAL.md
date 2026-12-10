@@ -89,3 +89,18 @@ Here are some photos:
 I decided to change some stuff in the design of the case because it didnt felt quite right. And I have spend the following days changing it. I forgot to make screenshots in the process, but here is the final result ![alt text](image-24.png) 
 I have also decided to get a shorter rotory encoder.
 **Total time spent: 6.5 hours**
+
+# December 5: I have finished the BOM and started the code 
+
+I have spend countless hours trying to find the components that I needed for a reasonable price. Most of them had customs, and hack club doenst pay for those so I had to search a lot more. But I ended up finding everything for a reasonable price.
+I starting setting up hackatime on this pc. And accidentally uploaded around 780 claude sessions to hackatime. Besides that. I decided to use ZMK since it is well known for split keyboards and it suited we well. ![alt text](image-25.png) I started reading the documentation since I neither coded a keyboard nor used ZMK before. ![alt text](image-26.png). I ended up coding some of the layout while reading the docs.
+**Total time spent: 4 hours**
+
+# December 6: I kept writing the code.
+
+I have finished the layout and started the config. I have been searching for different layouts online but ended up creating my own since none of them suited me. ![alt text](image-27.png)![alt text](image-28.png)
+**Total time spent: 4 hours**
+
+# December 10: I have finished everything
+
+I have finished the code of the keyboard. I have added the export files. I made a README.md and

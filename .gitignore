@@ -1,0 +1,5 @@
+# KiCad lock files (only exist while KiCad is open)
+*.lck
+# 3D models without a license: keep them local, not in the public repo
+my_keeb_v2_kicad/3d_models/Nice_Nano_V2.step
+my_keeb_v2_kicad/3d_models/Nice_View.step

@@ -1,0 +1,9 @@
+name: Build ZMK firmware
+on: [push, pull_request, workflow_dispatch]
+
+jobs:
+  build:
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@v0.3
+    with:
+      config_path: software_my_keeb_v2/config
+      build_matrix_path: software_my_keeb_v2/build.yaml

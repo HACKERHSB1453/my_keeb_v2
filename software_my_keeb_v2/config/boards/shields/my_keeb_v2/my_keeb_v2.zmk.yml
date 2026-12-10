@@ -1,0 +1,13 @@
+file_format: "1"
+id: my_keeb_v2
+name: My Keeb v2
+type: shield
+url: https://github.com/HACKERHSB1453/my_keeb_v2
+requires: [pro_micro]
+features:
+  - keys
+  - encoder
+siblings:
+  - my_keeb_v2_left
+  - my_keeb_v2_right
+  - my_keeb_v2_dongle
