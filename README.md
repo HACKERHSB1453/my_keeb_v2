@@ -2,7 +2,7 @@
 
 A wireless, low-profile split keyboard with a dongle, two rotary encoders and a 3D-printed case. Both halves send their key presses to a small dongle, and the dongle talks to the computer. It runs on ZMK firmware, has hot-swap switches, and is small enough to carry in a bag every day.
 
-![Case design in FreeCAD](image-24.png)
+![Case design in FreeCAD](images/image-24.png)
 
 ## Why I made it
 
@@ -30,11 +30,16 @@ Each half has a rotary encoder and a spot for a nice!view display. The nice!view
 ## Pictures
 
 ### 3D model
-![Case design in FreeCAD](image-24.png)
+![Case design in FreeCAD](images/image-24.png)
 
 ### PCB
-![alt text](image-17.png)
+![alt text](images/image-17.png)
 
+### Schematics
+![alt text](images/image-31.png)
+![alt text](images/image-32.png)
+![alt text](images/image-33.png)
+![alt text](images/image-34.png)
 ## Wiring
 
 Everything is on the PCB except the batteries. Each battery comes with a JST SYP plug that doesn't fit, so it is replaced with a JST PH pigtail
@@ -58,7 +63,7 @@ my_keeb_v2_kicad.FCStd  FreeCAD case design
 print_files/            STEP + STL of every printed part
 software_my_keeb_v2/    ZMK firmware config
 .github/workflows/      GitHub Actions firmware build
-docs/                   PCB renders and schematic images
+images/                 Pictures for the README and journal
 bom.csv                 Bill of materials
 JOURNAL.md              Build journal
 ```
