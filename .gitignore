@@ -3,3 +3,5 @@
 # 3D models without a license: keep them local, not in the public repo
 my_keeb_v2_kicad/3d_models/Nice_Nano_V2.step
 my_keeb_v2_kicad/3d_models/Nice_View.step
+# KiCad local history (its own git repo, made by KiCad)
+my_keeb_v2_kicad/.history/
