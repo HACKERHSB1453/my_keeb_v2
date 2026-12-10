@@ -103,4 +103,6 @@ I have finished the layout and started the config. I have been searching for dif
 
 # December 10: I have finished everything
 
-I have finished the code of the keyboard. I have added the export files. I made a README.md and
+I have finished the code of the keyboard. I have added the export files. I made a README.md and filled it with the information about the keyboard. ![alt text](image-29.png)
+I have also cleaned up the BOM. ![alt text](image-30.png). I have basically finished everything and it is ready to be submitted. 
+**Total time spent: 1.5 hours**

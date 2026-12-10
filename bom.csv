@@ -4,26 +4,26 @@ PCBs: main (both halves) + dongle,5 + 5,,"2-layer FR-4 1.6 mm, HASL with lead, t
 PCB shipping,1,,EuroPacket (DDP: customs paid by JLCPCB),JLCPCB,,,22.47,Cart 2026-12-01,7-10 business days; nothing to pay at delivery
 PCB VAT,1,,21% Spanish VAT charged at checkout,JLCPCB,,,8.65,Cart 2026-12-01,Order total $49.82
 --- Electronics ---,,,,,,,,,
-Controller,3,"U2, U3, U4",TENSTAR nRF52840 (nice!nano v2 compatible),AliExpress,Search: TENSTAR nRF52840 nice nano v2,€5.25,18.27,Cart 2026-12-05 (€15.75 for 3),"2 halves + dongle; ZMK board nice_nano_v2. AliExpress price incl. VAT, duty compensation + free shipping shown"
-Diode,100,D1-D42,"1N4148W-DIO, SOD-123",TME,TME symbol: 1N4148W-DIO,€0.027,3.07,Cart 2026-12-05,42 used + spares; TME prices shown incl. 21% VAT
+Controller,3,"U2, U3, U4",TENSTAR nRF52840 (nice!nano v2 compatible),AliExpress,Search: TENSTAR nRF52840 nice nano v2,€5.25,18.27,Cart 2026-12-05 (€15.75 for 3),2 halves + dongle (ZMK board: nice_nano_v2)
+Diode,100,D1-D42,"1N4148W-DIO, SOD-123",TME,TME symbol: 1N4148W-DIO,€0.027,3.07,Cart 2026-12-05,42 used + spares (100 is cheaper than 50)
 Power switch,4,SW1-SW3,"C&K PCM12SMTR, side slide switch",TME,TME symbol: PCM12SMTR,€1.49,6.90,Cart 2026-12-05,3 used + 1 spare
 Battery connector,4,BT2-BT4,"JST PH S2B-PH-SM4-TB(LF)(SN), side-entry SMD",TME,TME symbol: S2B-PH-SM4-TB,€0.428,1.98,Cart 2026-12-05,3 used + 1 spare
-TME shipping,1,,€7.14 shipping option (ground; batteries cannot go by air),TME,,€7.14,8.28,Cart 2026-12-05,TME cart total €38.49
-Battery,2,,"Akyga LiPo 401230, 3.7 V 110 mAh, protection board, 30 x 12 x 4 mm, JST SYP plug",TME,TME symbol: AKY-LP401230,€5.34,12.39,Cart 2026-12-05,Halves only (dongle runs on USB). Cut off the SYP plug and solder on a JST PH pigtail; red = + . Check polarity with a multimeter
+TME shipping,1,,Ground shipping (batteries cannot go by air),TME,,€7.14,8.28,Cart 2026-12-05,TME order total €38.49
+Battery,2,,"Akyga LiPo 401230, 3.7 V 110 mAh, protection board, 30 x 12 x 4 mm, JST SYP plug",TME,TME symbol: AKY-LP401230,€5.34,12.39,Cart 2026-12-05,Halves only; the dongle runs on USB. SYP plug replaced by a JST PH pigtail
 Heat shrink,5 m,,"Polyolefin 2:1, 2.4 mm -> 1.2 mm, black",TME,TME symbol: CB-HFT2.4/1M-BK,€0.20/m,1.16,Cart 2026-12-05,Insulates the battery wire joints
-JST PH pigtails,1 kit (30 sets),,JST PH 2.0 2-pin plug (PHR-2) with 150 mm 22AWG red/black wire,Amazon.es,"""30 Sets JST PH 2.0 Connector ... 150mm 22AWG""",~€7,8.12,Estimate,Plug that fits S2B-PH-SM4-TB. Fill in the real Amazon price
-Controller sockets,2 + 2,,"Male CONNFLY DS1004-1X40F11 (round machined, 1x40) + female CONNFLY DS1002-01-1X40V13 (round, 1x40)",TME,"TME symbols: DS1004-1X40F11, DS1002-01-1X40V13",€2.36 + €1.565,9.11,Cart 2026-12-05 (qty 2 each),Cut into 12-pin pieces. Check female insulator height: female + 3.0 mm must be 4.7-5.9 mm
-Rotary encoder,5,"SW4, SW5","EC11, 20 positions, with push switch, 15 mm D (half) shaft, 6 mm",AliExpress,Search: EC11 encoder 15mm half shaft,€4.21 for 5,4.88,"Cart 2026-12-05 (same store as switches, €34.85 total)",2 used; must be the 5-pin version with push switch
-Knob,2,,3D-printed knob for 6 mm D shaft (~6 mm tall),Printed (PETG),From the case filament,€0,0.00,Printed,Uses the same filament as the case
+JST PH pigtails,1 kit (30 sets),,JST PH 2.0 2-pin plug (PHR-2) with 150 mm 22AWG red/black wire,Amazon.es,"Amazon.es: ""30 Sets JST PH 2.0 Connector 2 Pins 150mm 22AWG""",~€7,8.12,Estimate,Plug that fits the PCB connector (S2B-PH-SM4-TB)
+Controller sockets,2 + 2,,"Male CONNFLY DS1004-1X40F11 (round machined, 1x40) + female CONNFLY DS1002-01-1X40V13 (round, 1x40)",TME,"TME symbols: DS1004-1X40F11, DS1002-01-1X40V13",€2.36 + €1.565,9.11,Cart 2026-12-05 (qty 2 each),Cut into 12-pin pieces
+Rotary encoder,5,"SW4, SW5","EC11, 20 positions, 5-pin with push switch, 15 mm D (half) shaft, 6 mm",AliExpress,Search: EC11 encoder 15mm half shaft,€4.21 for 5,4.88,Cart 2026-12-05,2 used; same store as the switches
+Knob,2,,3D-printed knob for 6 mm D shaft (~6 mm tall),Printed (PETG),From the case filament,€0,0.00,Printed,
 --- Switches and keycaps ---,,,,,,,,,
-Switches,50,CH1-CH42,"Kailh Deep Sea Silent Mini Whale (Choc V2 / PG1353, silent tactile, 45 gf, 55 gf bump)",AliExpress,https://www.aliexpress.com/item/1005012324646528.html (variant: Whale Silent),€0.61,35.54,Cart 2026-12-05 (€30.64: 20 + 30 pcs),42 used + 8 spares. Needs low-profile MX-style (Choc V2) keycaps
-Hot-swap sockets,50,CH1-CH42,Kailh Choc hot-swap socket CPG135001S30,AliExpress,Search: Kailh choc hotswap socket,€0.15,8.65,"Cart 2026-12-05 (€7.46: 2x10 + 30, Type B)","Confirm Type B = Choc socket (CPG135001S30), not MX"
-Keycaps,97 (set),,"Normal (full-size) MX keycaps, transparent black, side-printed, 97-key set",AliExpress,AliExpress (same store as tools),€11.57 set,13.42,Cart 2026-12-05,MX cross stem fits Choc V2. 42 x 1u used. Thumb keys CH1/CH22 may need trimming on the encoder side
---- Tools (needed: AliExpress only covers customs with 3+ items in the store cart) ---,,,,,,,,,
-Desoldering braid,1,,Copper solder wick,AliExpress,Same store as keycaps,€2.09,2.42,Cart 2026-12-05,For fixing solder bridges; 3rd/2nd item that unlocks duty compensation for the keycaps (cheapest no-customs option)
-Tweezers,5 pcs,,ESD tweezers set,AliExpress,Same store as keycaps,€2.20,2.55,Cart 2026-12-05,For placing diodes and small parts; 3rd/2nd item that unlocks duty compensation for the keycaps (cheapest no-customs option)
+Switches,50,CH1-CH42,"Kailh Deep Sea Silent Mini Whale (Choc V2 / PG1353, silent tactile, 45 gf, 55 gf bump)",AliExpress,https://www.aliexpress.com/item/1005012324646528.html (variant: Whale Silent),€0.61,35.54,Cart 2026-12-05 (€30.64: 20 + 30 pcs),42 used + 8 spares; same store as the encoders
+Hot-swap sockets,50,CH1-CH42,Kailh Choc hot-swap socket CPG135001S30,AliExpress,Search: Kailh choc hotswap socket,€0.15,8.65,Cart 2026-12-05 (€7.46),"2 x 10 + 30 pcs, variant Type B"
+Keycaps,97 (set),,"Normal (full-size) MX keycaps, transparent black, side-printed, 97-key set",AliExpress,AliExpress Choice: 97-key side-printed transparent black set,€11.57 set,13.42,Cart 2026-12-05,MX stem fits Choc V2. Thumb keys CH1/CH22 trimmed on the encoder side
+--- Tools (same AliExpress store as the keycaps: 3+ items needed for duty compensation) ---,,,,,,,,,
+Desoldering braid,1,,Copper solder wick,AliExpress,"AliExpress, same store as the keycaps",€2.09,2.42,Cart 2026-12-05,For fixing solder bridges
+Tweezers,5 pcs,,ESD tweezers set,AliExpress,"AliExpress, same store as the keycaps",€2.20,2.55,Cart 2026-12-05,For placing diodes and small parts
 --- Case ---,,,,,,,,,
-Filament,1 kg,,"ELEGOO PETG Fast (Rapid PETG) 1.75 mm 1 kg, black",Amazon.es,"Amazon.es: ""ELEGOO PETG Filament Fast 1.75 1kg Black""",€13.99,16.23,Listing 2026-12-05,Friend prints on an Ender 3. ~100-150 g used
-Screws (PCB to case),3 x 50,"H2-H4, H6-H9",M2 x 4 ultra-thin flat head hex socket (LUOTESI),AliExpress,"""Tornillos de cabeza plana ultrafina"" M2 50pcs/4mm",€2.29,7.97,Cart 2026-12-05 (€6.87),3 packs needed for duty compensation. 7 used; head must be <=1 mm
+Filament,1 kg,,"ELEGOO PETG Fast (Rapid PETG) 1.75 mm 1 kg, black",Amazon.es,"Amazon.es: ""ELEGOO PETG Filament Fast 1.75 1kg Black""",€13.99,16.23,Listing 2026-12-05,Printed by a friend on an Ender 3; ~100-150 g used
+Screws (PCB to case),3 x 50,"H2-H4, H6-H9",M2 x 4 ultra-thin flat head hex socket (LUOTESI),AliExpress,"""Tornillos de cabeza plana ultrafina"" M2 50pcs/4mm",€2.29,7.97,Cart 2026-12-05 (€6.87),7 used; head <=1 mm (sits under the plate). 3 packs for duty compensation
 Screws (lids),100,"H1, H5, H10-H12","M2 x 5 cheese head DIN 7985, Phillips, zinc",TME,TME symbol: M2X5/D7985B,€0.015,1.75,Cart 2026-12-05,5 used
---- Total ---,,,,,,,212.51,,EUR converted at 1 EUR = 1.16 USD. Fill in real cart prices before submitting. Not bought now: 2x nice!view (J1/J2 stay empty)
+--- Total ---,,,,,,,212.51,,"EUR converted at 1 EUR = 1.16 USD. Prices include VAT. J1/J2 (nice!view) left empty, not bought"
